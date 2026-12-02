@@ -1,17 +1,17 @@
 [
   {
     "id": "1",
-    "firm": "MORGAN STANLEY",
-    "priority": "high",
-    "signal_type": "crypto_signal",
-    "signal_category": "general",
-    "trigger": "Explicit crypto-related language found in recent media coverage",
-    "why_now": "This is recent, explicit crypto or digital-asset language tied to a specific media source.",
-    "source": "https://seekingalpha.com/article/4929566-morgan-stanley-why-crypto-strengthens-the-wealth-management-flywheel",
-    "source_label": "seekingalpha.com",
-    "source_date": "Mon, 03 Aug 2026 11:16:00 GMT",
-    "evidence": "Morgan Stanley: Why Crypto Strengthens The Wealth Management Flywheel Morgan Stanley is increasingly driven by its wealth management franchise, wh",
-    "hook": "Saw the recent crypto-related signal \u2014 curious how you're thinking about digital asset access and implementation for clients.",
+    "firm": "ICE DATA PRICING & REFERENCE DATA, LLC",
+    "priority": "medium",
+    "signal_type": "etf_activity",
+    "signal_category": "portfolio",
+    "trigger": "Portfolio activity involving crypto-related instruments detected in recent media",
+    "why_now": "This is a recent portfolio, ETF, demand, or adjacent alternatives signal that may indicate growing relevance of digital assets.",
+    "source": "https://cryptobriefing.com/wealth-advisors-record-bitcoin-etf-share/",
+    "source_label": "cryptobriefing.com",
+    "source_date": "Tue, 24 Nov 2026 04:00:00 GMT",
+    "evidence": "Wealth advisors now hold a record 40.5% of institutional Bitcoin ETF shares Wealth advisors hold a record 40.5% of institutional Bitcoin ETF shares as basis-trade hedge funds fall to 9",
+    "hook": "Saw the recent ETF or portfolio activity \u2014 curious whether digital assets are becoming more relevant in portfolio construction conversations.",
     "contacts": [
       "Chief Investment Officer",
       "Managing Partner"
@@ -29,20 +29,20 @@
   },
   {
     "id": "2",
-    "firm": "TORREY GROWTH & INCOME ADVISORS, LLC",
+    "firm": "MORGAN STANLEY",
     "priority": "high",
-    "signal_type": "product_launch",
-    "signal_category": "offering",
+    "signal_type": "crypto_signal",
+    "signal_category": "general",
     "trigger": "Explicit crypto-related language found in recent media coverage",
     "why_now": "This is recent, explicit crypto or digital-asset language tied to a specific media source.",
-    "source": "https://247wallst.com/cards/rex-extended-its-covered-call-income-line-into-themes-launc-coii-new-etf-digest-01m8q5wh8aj0ffv32rjwfm9xan",
-    "source_label": "247wallst.com",
-    "source_date": "Mon, 30 Nov 2026 13:29:00 GMT",
-    "evidence": "REX Launches Three Covered-Call ETFs Targeting AI, Crypto, and FANG REX extended its covered-call income line into themes, launching AI, crypto, and FANG growth-and-income funds",
-    "hook": "Saw the recent launch or product signal \u2014 curious how you're thinking about bringing digital-asset capabilities into the client offering.",
+    "source": "https://seekingalpha.com/article/4929566-morgan-stanley-why-crypto-strengthens-the-wealth-management-flywheel",
+    "source_label": "seekingalpha.com",
+    "source_date": "Mon, 03 Aug 2026 11:16:00 GMT",
+    "evidence": "Morgan Stanley: Why Crypto Strengthens The Wealth Management Flywheel Morgan Stanley is increasingly driven by its wealth management franchise, wh",
+    "hook": "Saw the recent crypto-related signal \u2014 curious how you're thinking about digital asset access and implementation for clients.",
     "contacts": [
-      "George Hoover",
-      "Eden Morimoto"
+      "Chief Investment Officer",
+      "Managing Partner"
     ],
     "status": "new",
     "firm_profile": {
@@ -71,6 +71,34 @@
     "contacts": [
       "Chief Investment Officer",
       "Managing Partner"
+    ],
+    "status": "new",
+    "firm_profile": {
+      "aum": null,
+      "aum_bucket": "unknown",
+      "growth_1y": null,
+      "asset_focus": [],
+      "product_types": [],
+      "bd_affiliated": null,
+      "independence": "unknown"
+    }
+  },
+  {
+    "id": "4",
+    "firm": "TORREY GROWTH & INCOME ADVISORS, LLC",
+    "priority": "high",
+    "signal_type": "product_launch",
+    "signal_category": "offering",
+    "trigger": "Explicit crypto-related language found in recent media coverage",
+    "why_now": "This is recent, explicit crypto or digital-asset language tied to a specific media source.",
+    "source": "https://247wallst.com/cards/rex-extended-its-covered-call-income-line-into-themes-launc-coii-new-etf-digest-01m8q5wh8aj0ffv32rjwfm9xan",
+    "source_label": "247wallst.com",
+    "source_date": "Mon, 30 Nov 2026 13:29:00 GMT",
+    "evidence": "REX Launches Three Covered-Call ETFs Targeting AI, Crypto, and FANG REX extended its covered-call income line into themes, launching AI, crypto, and FANG growth-and-income funds",
+    "hook": "Saw the recent launch or product signal \u2014 curious how you're thinking about bringing digital-asset capabilities into the client offering.",
+    "contacts": [
+      "George Hoover",
+      "Eden Morimoto"
     ],
     "status": "new",
     "firm_profile": {
