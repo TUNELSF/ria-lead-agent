@@ -29,34 +29,6 @@
   },
   {
     "id": "2",
-    "firm": "NEW STREET RESEARCH LLP",
-    "priority": "high",
-    "signal_type": "crypto_signal",
-    "signal_category": "general",
-    "trigger": "Explicit crypto-related language found in recent media coverage",
-    "why_now": "This is recent, explicit crypto or digital-asset language tied to a specific media source.",
-    "source": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/",
-    "source_label": "fool.com",
-    "source_date": "Wed, 09 Dec 2026 14:33:00 GMT",
-    "evidence": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost",
-    "hook": "Saw the recent crypto-related signal \u2014 curious how you're thinking about digital asset access and implementation for clients.",
-    "contacts": [
-      "Chief Investment Officer",
-      "Managing Partner"
-    ],
-    "status": "new",
-    "firm_profile": {
-      "aum": null,
-      "aum_bucket": "unknown",
-      "growth_1y": null,
-      "asset_focus": [],
-      "product_types": [],
-      "bd_affiliated": null,
-      "independence": "unknown"
-    }
-  },
-  {
-    "id": "3",
     "firm": "ICE DATA PRICING & REFERENCE DATA, LLC",
     "priority": "medium",
     "signal_type": "etf_activity",
@@ -84,7 +56,7 @@
     }
   },
   {
-    "id": "4",
+    "id": "3",
     "firm": "DBA BIG MONEY RETIREMENT AND BIG RETIREMENT",
     "priority": "high",
     "signal_type": "crypto_signal",
@@ -112,7 +84,7 @@
     }
   },
   {
-    "id": "5",
+    "id": "4",
     "firm": "MORGAN STANLEY",
     "priority": "high",
     "signal_type": "crypto_signal",
