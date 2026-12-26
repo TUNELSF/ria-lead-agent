@@ -29,34 +29,6 @@
   },
   {
     "id": "2",
-    "firm": "DBA BIG MONEY RETIREMENT AND BIG RETIREMENT",
-    "priority": "high",
-    "signal_type": "crypto_signal",
-    "signal_category": "general",
-    "trigger": "Explicit crypto-related language found in recent media coverage",
-    "why_now": "This is recent, explicit crypto or digital-asset language tied to a specific media source.",
-    "source": "https://www.msn.com/en-us/news/other/stocks-are-up-but-gold-and-bitcoin-are-down-big-in-2026-which-is-the-best-buy-before-year-end/ar-AA2iMQxC",
-    "source_label": "msn.com",
-    "source_date": "Thu, 03 Dec 2026 03:45:02 GMT",
-    "evidence": "Stocks Are Up, but Gold and Bitcoin Are Down Big in 2026. Which Is the Best Buy Before Year-End? Your target allocation, not the calendar, should decide wh",
-    "hook": "Saw the recent crypto-related signal \u2014 curious how you're thinking about digital asset access and implementation for clients.",
-    "contacts": [
-      "Johnathan Burgess",
-      "Nancy Dhillon"
-    ],
-    "status": "new",
-    "firm_profile": {
-      "aum": null,
-      "aum_bucket": "unknown",
-      "growth_1y": null,
-      "asset_focus": [],
-      "product_types": [],
-      "bd_affiliated": null,
-      "independence": "unknown"
-    }
-  },
-  {
-    "id": "3",
     "firm": "MORGAN STANLEY",
     "priority": "high",
     "signal_type": "crypto_signal",
@@ -71,6 +43,34 @@
     "contacts": [
       "Chief Investment Officer",
       "Managing Partner"
+    ],
+    "status": "new",
+    "firm_profile": {
+      "aum": null,
+      "aum_bucket": "unknown",
+      "growth_1y": null,
+      "asset_focus": [],
+      "product_types": [],
+      "bd_affiliated": null,
+      "independence": "unknown"
+    }
+  },
+  {
+    "id": "3",
+    "firm": "DBA BIG MONEY RETIREMENT AND BIG RETIREMENT",
+    "priority": "medium",
+    "signal_type": "etf_activity",
+    "signal_category": "portfolio",
+    "trigger": "Portfolio activity involving crypto-related instruments detected in recent media",
+    "why_now": "This is a recent portfolio, ETF, demand, or adjacent alternatives signal that may indicate growing relevance of digital assets.",
+    "source": "https://www.morningstar.com/alternative-investments/crypto-etf-investors-have-lost-billions-since-funds-launched-now-what",
+    "source_label": "morningstar.com",
+    "source_date": "Mon, 07 Dec 2026 06:34:00 GMT",
+    "evidence": "Crypto ETF Investors Have Lost Billions Since the Funds Launched. Now What? That said, we\u2019ve also seen other types of funds wh",
+    "hook": "Saw the recent ETF or portfolio activity \u2014 curious whether digital assets are becoming more relevant in portfolio construction conversations.",
+    "contacts": [
+      "Johnathan Burgess",
+      "Nancy Dhillon"
     ],
     "status": "new",
     "firm_profile": {
